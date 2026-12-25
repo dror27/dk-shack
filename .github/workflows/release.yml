@@ -1,4 +1,4 @@
-name: Release books
+name: Release
 
 on:
   push:
