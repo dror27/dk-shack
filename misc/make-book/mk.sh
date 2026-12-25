@@ -1,3 +1,3 @@
 #!/bin/bash
 
-jupyter-nbconvert make-book-latex.ipynb --to script --stdout | python
+cd "$(dirname "$0")" && python make_book.py "$@"
